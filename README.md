@@ -1,8 +1,8 @@
 # EXPERIMENT-04-INTERRUPT-GENERATION-USING-SENSOR-AND-VISUALIZING-USING-SERIAL-MONITOR
 
-###  NAME: Naveen Kumar T
-###  ROLL NO : 212223220067
-###  DEPARTMENT: IT
+###  NAME: SHANMUGA PRIYA T
+###  ROLL NO : 212223045003
+###  DEPARTMENT: CSE
 ### Aim:
 To Interface a IR Sensor to digital port of iot development board  and generate an interrupt and visualize on the serial monitor 
 
